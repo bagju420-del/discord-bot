@@ -1,0 +1,13 @@
+{
+  "name": "discord-word-game-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that makes players write a word in chat or get timed out",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
